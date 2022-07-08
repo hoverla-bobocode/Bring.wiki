@@ -1,3 +1,5 @@
+## Ticket board
+ - https://trello.com/b/HeZb5tOF/bring
 ## Meetings 
  - share status daily in **hoverla-status-share** slack channel
 
