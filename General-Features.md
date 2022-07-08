@@ -1,16 +1,16 @@
-1) Required DI
-  - constructor
-    *  figure out how to handle several constructors
-  - fields 
-    *  has to be marked with annotation
+## Required DI types
+   1) constructor injection
+     *  figure out how to handle several constructors
+   2) field injection
+     *  has to be marked with annotation
 
-   Optional
-  - setters
-  - bean post initialization
-  - lazy beans
-  - scope
+  _Optional_
+   - setters
+   - bean post initialization
+   - lazy beans
+   - scope
 
-2) Required Configuration
+## Required Configuration
   - via annotations 
   - java configuration
    
@@ -19,5 +19,5 @@
   - json
   - yaml
 
-3) Application property file (Optional)
+## Application property file (Optional)
    
