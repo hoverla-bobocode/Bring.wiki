@@ -6,6 +6,9 @@
 
    Optional
   - setters
+  - bean post initialization
+  - lazy beans
+  - scope
 
 2) Required Configuration
   - via annotations 
