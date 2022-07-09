@@ -19,5 +19,7 @@
   - json
   - yaml
 
-## Application property file (Optional)
+## Application property file
+  - allow users to specify folders of their bean configurations for scanning
+  - switch logging level
    
